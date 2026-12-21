@@ -23,7 +23,7 @@ and publishes it to GHCR with two tags:
   commit.
 
 The publish workflow then signs the image digest with cosign, keyless, using
- the workflow's GitHub OIDC identity. The image carries the commit SHA as its
+the workflow's GitHub OIDC identity. The image carries the commit SHA as its
 `org.opencontainers.image.revision` label, so every merge gives a new digest.
 
 Pull requests build the image for both platforms without pushing it and lint
